@@ -377,7 +377,7 @@
     { name: "Row Level Security", role: "مفتاح المتصفح يقرأ ويضيف بس، مفيش تعديل ولا حذف" },
     { name: "localStorage", role: "المنطقة المختارة والبلاغات ومعرّف الجهاز اللي بيتحسب بيه التأكيد" },
     { name: "SVG مرسوم بالكود", role: "رسوم لوحة شركة الكهرباء" },
-    { name: "surge.sh", role: "استضافة ملفات التطبيق على HTTPS" }
+    { name: "GitHub Pages + Render (نسخة احتياطية)", role: "استضافة ملفات التطبيق على HTTPS" }
   ];
 
   // src/app.ts
