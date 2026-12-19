@@ -385,7 +385,7 @@
   var API = ((_a = window.FANOUS_API) != null ? _a : "").replace(/\/$/, "");
   var RELAY = "https://niphouglkjbmgknorulq.supabase.co";
   var RELAY_KEY = "sb_publishable_POskqXhLugUoFpqTUlkm7Q_lrra65Cg";
-  var APP_URL = "https://fanous-eg.surge.sh";
+  var APP_URL = "https://aserabdelaal.github.io/fanous-eg/";
   var CONFIRM_NEEDED = 2;
   var PRED_LEAD_MIN = 30;
   var SYNC_ON = Boolean(API) || Boolean(RELAY);
