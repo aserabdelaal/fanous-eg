@@ -1,5 +1,5 @@
 /* فانوس — عامل الخدمة: بيخلي التطبيق يفتح من غير إنترنت وبيوصّل التنبيهات */
-const CACHE = 'fanous-v9';
+const CACHE = 'fanous-v10';
 const SHELL = [
     './',
     'index.html',
